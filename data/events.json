@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-05T12:05:36+00:00",
+ "generated_at": "2026-12-05T13:16:08+00:00",
  "sources": {
   "traillab": {
    "status": "ok",
    "count": 3,
-   "fetched_at": "2026-12-05T12:01:24+00:00"
+   "fetched_at": "2026-12-05T13:11:58+00:00"
   },
   "utmb": {
    "status": "ok",
    "count": 61,
-   "fetched_at": "2026-12-05T12:01:24+00:00"
+   "fetched_at": "2026-12-05T13:11:58+00:00"
   },
   "intervals": {
    "status": "ok",
    "count": 999,
-   "fetched_at": "2026-12-05T12:01:24+00:00"
+   "fetched_at": "2026-12-05T13:11:58+00:00"
   },
   "duv": {
    "status": "ok",
-   "count": 2353,
-   "fetched_at": "2026-12-05T12:01:24+00:00"
+   "count": 2360,
+   "fetched_at": "2026-12-05T13:11:58+00:00"
   }
  },
  "events": [
@@ -10537,6 +10537,82 @@
    "id": "3def39c2af0f"
   },
   {
+   "name": "2ª SP Endurance Challenge International 100km",
+   "start_date": "2026-12-19",
+   "source": "duv",
+   "source_id": "138945",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138945",
+   "end_date": "2026-12-19",
+   "country": "BR",
+   "city": "Sao Paulo",
+   "lat": -23.5475,
+   "lon": -46.63611,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 100.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138945",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138945",
+     "id": "7f76d52bfeef"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "7f76d52bfeef"
+  },
+  {
+   "name": "2ª SP Endurance Challenge Réveillon 2026",
+   "start_date": "2026-12-19",
+   "source": "duv",
+   "source_id": "128935",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128935",
+   "end_date": "2026-12-20",
+   "country": "BR",
+   "city": "São Paulo",
+   "lat": -23.5475,
+   "lon": -46.63611,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 60.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "128935",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128935",
+     "id": "40276630b34d"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "40276630b34d"
+  },
+  {
    "name": "3rd New Corella Trail Ultra",
    "start_date": "2026-12-19",
    "source": "duv",
@@ -12666,44 +12742,6 @@
    ],
    "fetched_at": "2026-11-15T10:58:30+00:00",
    "id": "914a3ca637f9"
-  },
-  {
-   "name": "2ª SP Endurance Challenge Réveillon 2026",
-   "start_date": "2026-12-26",
-   "source": "duv",
-   "source_id": "128935",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128935",
-   "end_date": "2026-12-27",
-   "country": "BR",
-   "city": "São Paulo",
-   "lat": -23.5475,
-   "lon": -46.63611,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 60.0,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "128935",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128935",
-     "id": "40276630b34d"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "40276630b34d"
   },
   {
    "name": "Chevin Chase",
@@ -34065,6 +34103,39 @@
    "id": "04a5ce4b1b85"
   },
   {
+   "name": "2º Ultra Loucos Backyard do dia",
+   "start_date": "2027-02-27",
+   "source": "duv",
+   "source_id": "138950",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138950",
+   "end_date": "2027-02-28",
+   "country": "BR",
+   "city": "São Bernardo do Campo",
+   "lat": -23.69389,
+   "lon": -46.565,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138950",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138950",
+     "id": "67ed0a8457ce"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "67ed0a8457ce"
+  },
+  {
    "name": "3rd Horse Thief Trail Run",
    "start_date": "2027-02-27",
    "source": "duv",
@@ -37260,6 +37331,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "080c0b1b5566"
+  },
+  {
+   "name": "2° Ultramaratona Peixe-Boi",
+   "start_date": "2027-03-06",
+   "source": "duv",
+   "source_id": "130608",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130608",
+   "end_date": "2027-03-06",
+   "country": "BR",
+   "city": "Lucena",
+   "lat": -6.90028,
+   "lon": -34.86889,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "130608",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130608",
+     "id": "c27436d768db"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "c27436d768db"
   },
   {
    "name": "2° Ultramaratona Peixo-Boi",
@@ -48364,6 +48473,39 @@
    "id": "d143f7bc9339"
   },
   {
+   "name": "5ª The Ark 24h",
+   "start_date": "2027-03-27",
+   "source": "duv",
+   "source_id": "138951",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138951",
+   "end_date": "2027-03-28",
+   "country": "BR",
+   "city": "Charqueada SP",
+   "lat": -29.95472,
+   "lon": -51.62528,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138951",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138951",
+     "id": "aefbecf983e7"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "aefbecf983e7"
+  },
+  {
    "name": "79. Paderborner Osterlauf",
    "start_date": "2027-03-27",
    "source": "intervals",
@@ -57272,6 +57414,44 @@
    ],
    "fetched_at": "2026-12-05T12:01:24+00:00",
    "id": "01c81158c618"
+  },
+  {
+   "name": "3° Serra do Cabral Ultra Trail",
+   "start_date": "2027-04-17",
+   "source": "duv",
+   "source_id": "138949",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138949",
+   "end_date": "2027-04-17",
+   "country": "BR",
+   "city": "Buenopolis",
+   "lat": -17.87333,
+   "lon": -44.18,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 47.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138949",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138949",
+     "id": "105a2712c6d4"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "105a2712c6d4"
   },
   {
    "name": "4 Rureifel-Trail",
@@ -104032,6 +104212,52 @@
    "id": "bce82d998e26"
   },
   {
+   "name": "3° Ultramaratona Night Run Londrina",
+   "start_date": "2027-08-14",
+   "source": "duv",
+   "source_id": "138942",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138942",
+   "end_date": "2027-08-15",
+   "country": "BR",
+   "city": "Londrina",
+   "lat": -23.31028,
+   "lon": -51.16278,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 60.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 80.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 100.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138942",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138942",
+     "id": "0ec78547c107"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "0ec78547c107"
+  },
+  {
    "name": "43. Josef-Kaderhandt Waldlauf",
    "start_date": "2027-08-14",
    "source": "duv",
@@ -106439,6 +106665,39 @@
    ],
    "fetched_at": "2026-12-04T04:21:53+00:00",
    "id": "91c30364e5a7"
+  },
+  {
+   "name": "7ª Ultra 24horas de Criciuma",
+   "start_date": "2027-08-24",
+   "source": "duv",
+   "source_id": "138941",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138941",
+   "end_date": "2027-08-25",
+   "country": "BR",
+   "city": "Criciuma",
+   "lat": -28.6775,
+   "lon": -49.36972,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138941",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138941",
+     "id": "9d1c8421d758"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "9d1c8421d758"
   },
   {
    "name": "UTMB",
@@ -117121,6 +117380,39 @@
    "id": "08dac1fa1bb6"
   },
   {
+   "name": "3° A Lenda Backyard",
+   "start_date": "2027-09-27",
+   "source": "duv",
+   "source_id": "138946",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138946",
+   "end_date": "2027-09-28",
+   "country": "BR",
+   "city": "Cajamar",
+   "lat": -23.35611,
+   "lon": -46.87694,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "138946",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138946",
+     "id": "e5742245a60b"
+    }
+   ],
+   "fetched_at": "2026-12-05T13:11:58+00:00",
+   "id": "e5742245a60b"
+  },
+  {
    "name": "4th Waimushan Ultra Run",
    "start_date": "2027-09-27",
    "source": "duv",
@@ -126027,44 +126319,6 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "e9bbf84d2a43"
-  },
-  {
-   "name": "3° Ultramaratona Peixe-Boi",
-   "start_date": "2028-03-05",
-   "source": "duv",
-   "source_id": "130608",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130608",
-   "end_date": "2028-03-05",
-   "country": "BR",
-   "city": "Lucena",
-   "lat": -6.90028,
-   "lon": -34.86889,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 50.0,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "130608",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130608",
-     "id": "c27436d768db"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "c27436d768db"
   },
   {
    "name": "Balaton100 Supermarathon",
