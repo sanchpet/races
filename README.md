@@ -1,6 +1,6 @@
 # races
 
-A calendar of trail, road and ultra races worldwide, aggregated from public race calendars. This repository is the data side: parsers and a daily feed. The page that shows it is part of the [sanch.pet](https://sanch.pet/en/sport/races) garden ([sanchpet/garden](https://github.com/sanchpet/garden)), where races the owner plans to run are highlighted.
+A calendar of trail, road and ultra races worldwide, aggregated from public race calendars. This repository is the data side: parsers and a daily feed. The page that shows it is part of the [sanch.pet](https://sanch.pet/en/sport/races) site ([sanchpet/sanch.pet](https://github.com/sanchpet/sanch.pet)), where races the owner plans to run are highlighted.
 
 ## How it works
 

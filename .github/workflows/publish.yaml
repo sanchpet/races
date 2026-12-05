@@ -84,9 +84,9 @@ jobs:
           client-id: ${{ vars.HEV_CLIENT_ID }}
           private-key: ${{ secrets.HEV_APP_KEY }}
           owner: sanchpet
-          repositories: garden
+          repositories: sanch.pet
           permission-contents: write
       - name: Rebuild the site
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
-        run: gh api repos/sanchpet/garden/dispatches -f event_type=races-feed
+        run: gh api repos/sanchpet/sanch.pet/dispatches -f event_type=races-feed
