@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-08T14:35:22+00:00",
+ "generated_at": "2026-12-09T16:54:29+00:00",
  "sources": {
   "traillab": {
    "status": "ok",
    "count": 3,
-   "fetched_at": "2026-12-08T14:31:12+00:00"
+   "fetched_at": "2026-12-09T16:50:13+00:00"
   },
   "utmb": {
    "status": "ok",
    "count": 61,
-   "fetched_at": "2026-12-08T14:31:12+00:00"
+   "fetched_at": "2026-12-09T16:50:13+00:00"
   },
   "intervals": {
    "status": "ok",
-   "count": 984,
-   "fetched_at": "2026-12-08T14:31:12+00:00"
+   "count": 1004,
+   "fetched_at": "2026-12-09T16:50:13+00:00"
   },
   "duv": {
    "status": "ok",
-   "count": 2352,
-   "fetched_at": "2026-12-08T14:31:12+00:00"
+   "count": 2377,
+   "fetched_at": "2026-12-09T16:50:13+00:00"
   }
  },
  "events": [
@@ -55,143 +55,6 @@
    ],
    "fetched_at": "2026-11-06T10:57:06+00:00",
    "id": "fe523586c2bd"
-  },
-  {
-   "name": "2nd Zamboanga to Ipil Ultramarathon",
-   "start_date": "2026-12-07",
-   "source": "duv",
-   "source_id": "135272",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135272",
-   "end_date": "2026-12-08",
-   "country": "PH",
-   "city": "Zamboanga City",
-   "lat": 6.91028,
-   "lon": 122.07389,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 137.0,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "asia"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "135272",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135272",
-     "id": "d13494e3dd7c"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "d13494e3dd7c"
-  },
-  {
-   "name": "Cruce",
-   "start_date": "2026-12-08",
-   "source": "intervals",
-   "source_id": "13907",
-   "source_url": "https://www.intervals.icu/events/13907/",
-   "end_date": "2026-12-08",
-   "country": "AR",
-   "city": "Río Negro",
-   "lat": null,
-   "lon": null,
-   "discipline": "road",
-   "distances": [],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "13907",
-     "source_url": "https://www.intervals.icu/events/13907/",
-     "id": "e2e0f7bee258"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "e2e0f7bee258"
-  },
-  {
-   "name": "El Cruce",
-   "start_date": "2026-12-08",
-   "source": "intervals",
-   "source_id": "13908",
-   "source_url": "https://www.intervals.icu/events/13908/",
-   "end_date": "2026-12-08",
-   "country": "AR",
-   "city": "Río Negro",
-   "lat": null,
-   "lon": null,
-   "discipline": "road",
-   "distances": [],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "13908",
-     "source_url": "https://www.intervals.icu/events/13908/",
-     "id": "c8a194f9a7f2"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "c8a194f9a7f2"
-  },
-  {
-   "name": "El Cruce grupo 4",
-   "start_date": "2026-12-08",
-   "source": "intervals",
-   "source_id": "11396",
-   "source_url": "https://www.intervals.icu/events/11396/",
-   "end_date": "2026-12-08",
-   "country": "AR",
-   "city": "Río Negro Province",
-   "lat": null,
-   "lon": null,
-   "discipline": "trail",
-   "distances": [],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "11396",
-     "source_url": "https://www.intervals.icu/events/11396/",
-     "id": "2d8f1016a183"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "2d8f1016a183"
   },
   {
    "name": "4th Winter Downs 200",
@@ -2692,6 +2555,44 @@
    ],
    "fetched_at": "2026-11-07T10:15:44+00:00",
    "id": "3315beaf98d0"
+  },
+  {
+   "name": "Carrera 10k Empresas 2026",
+   "start_date": "2026-12-13",
+   "source": "intervals",
+   "source_id": "15484",
+   "source_url": "https://www.intervals.icu/events/15484/",
+   "end_date": "2026-12-13",
+   "country": "ES",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15484",
+     "source_url": "https://www.intervals.icu/events/15484/",
+     "id": "3ee9b0cc4167"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "3ee9b0cc4167"
   },
   {
    "name": "Carrera de navidad Cercedilla",
@@ -5685,6 +5586,44 @@
    "id": "07f284e818c1"
   },
   {
+   "name": "9,3km",
+   "start_date": "2026-12-20",
+   "source": "intervals",
+   "source_id": "15493",
+   "source_url": "https://www.intervals.icu/events/15493/",
+   "end_date": "2026-12-20",
+   "country": "ES",
+   "city": "Bizkaia",
+   "lat": null,
+   "lon": null,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 9.3,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15493",
+     "source_url": "https://www.intervals.icu/events/15493/",
+     "id": "4735ac0071f3"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "4735ac0071f3"
+  },
+  {
    "name": "9th Okinawa",
    "start_date": "2026-12-20",
    "source": "duv",
@@ -5976,6 +5915,44 @@
    "id": "9bc08b80e1c9"
   },
   {
+   "name": "Nessebar Half Marathon 2026",
+   "start_date": "2026-12-20",
+   "source": "intervals",
+   "source_id": "15491",
+   "source_url": "https://www.intervals.icu/events/15491/",
+   "end_date": "2026-12-20",
+   "country": "BG",
+   "city": "Nessebar",
+   "lat": 42.65921,
+   "lon": 27.73602,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 21.1,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15491",
+     "source_url": "https://www.intervals.icu/events/15491/",
+     "id": "1859ffed72fb"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "1859ffed72fb"
+  },
+  {
    "name": "SINSON 10K",
    "start_date": "2026-12-20",
    "source": "intervals",
@@ -6012,6 +5989,44 @@
    ],
    "fetched_at": "2026-11-11T11:02:01+00:00",
    "id": "b10ee08b5551"
+  },
+  {
+   "name": "Sin Son 10K",
+   "start_date": "2026-12-20",
+   "source": "intervals",
+   "source_id": "15487",
+   "source_url": "https://www.intervals.icu/events/15487/",
+   "end_date": "2026-12-20",
+   "country": "ES",
+   "city": "La Coruña",
+   "lat": 43.37135,
+   "lon": -8.396,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15487",
+     "source_url": "https://www.intervals.icu/events/15487/",
+     "id": "56f5b0654a05"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "56f5b0654a05"
   },
   {
    "name": "São Silvestre Porto 2026",
@@ -14994,6 +15009,44 @@
    "id": "c71af6091eaa"
   },
   {
+   "name": "Phunt 50k",
+   "start_date": "2027-01-16",
+   "source": "intervals",
+   "source_id": "15474",
+   "source_url": "https://www.intervals.icu/events/15474/",
+   "end_date": "2027-01-16",
+   "country": "US",
+   "city": "Elkton",
+   "lat": 39.60678,
+   "lon": -75.83327,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15474",
+     "source_url": "https://www.intervals.icu/events/15474/",
+     "id": "bb44f242da10"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "bb44f242da10"
+  },
+  {
    "name": "Pół Dzika 27km",
    "start_date": "2027-01-16",
    "source": "intervals",
@@ -18182,6 +18235,39 @@
    ],
    "fetched_at": "2026-11-11T11:02:01+00:00",
    "id": "957c389fbcf8"
+  },
+  {
+   "name": "Aalst loopt",
+   "start_date": "2027-01-24",
+   "source": "intervals",
+   "source_id": "15466",
+   "source_url": "https://www.intervals.icu/events/15466/",
+   "end_date": "2027-01-24",
+   "country": "BE",
+   "city": "Aalst",
+   "lat": 50.93604,
+   "lon": 4.0355,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15466",
+     "source_url": "https://www.intervals.icu/events/15466/",
+     "id": "c5559b93966a"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "c5559b93966a"
   },
   {
    "name": "Graz Winterrun 2",
@@ -21639,6 +21725,44 @@
    "id": "0cbc71341fd6"
   },
   {
+   "name": "Carrera 10k Cobo Calleja 2027",
+   "start_date": "2027-02-06",
+   "source": "intervals",
+   "source_id": "15486",
+   "source_url": "https://www.intervals.icu/events/15486/",
+   "end_date": "2027-02-06",
+   "country": "ES",
+   "city": "polígono Cobo Calleja",
+   "lat": null,
+   "lon": null,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15486",
+     "source_url": "https://www.intervals.icu/events/15486/",
+     "id": "8d93fd38c24b"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "8d93fd38c24b"
+  },
+  {
    "name": "Falkirk 7 Hour Ultra - Trailspire Ultra",
    "start_date": "2027-02-06",
    "source": "duv",
@@ -23330,6 +23454,44 @@
    "id": "2c8f4cd3d1be"
   },
   {
+   "name": "9 Höga Kusten Winter Trail",
+   "start_date": "2027-02-13",
+   "source": "duv",
+   "source_id": "139142",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139142",
+   "end_date": "2027-02-13",
+   "country": "SE",
+   "city": "Docksta",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139142",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139142",
+     "id": "9e2b7d209202"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "9e2b7d209202"
+  },
+  {
    "name": "9th Outlaw 100 Oklahoma",
    "start_date": "2027-02-13",
    "source": "duv",
@@ -23768,6 +23930,44 @@
    "id": "3519ff473ee2"
   },
   {
+   "name": "10k",
+   "start_date": "2027-02-14",
+   "source": "intervals",
+   "source_id": "15494",
+   "source_url": "https://www.intervals.icu/events/15494/",
+   "end_date": "2027-02-14",
+   "country": "ES",
+   "city": "Valladolid",
+   "lat": 41.65541,
+   "lon": -4.72353,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15494",
+     "source_url": "https://www.intervals.icu/events/15494/",
+     "id": "89709c105310"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "89709c105310"
+  },
+  {
    "name": "10k Castellón de la Plana",
    "start_date": "2027-02-14",
    "source": "intervals",
@@ -24109,6 +24309,44 @@
    "id": "43a4c0364321"
   },
   {
+   "name": "6 Snapphaneracet 50 km",
+   "start_date": "2027-02-14",
+   "source": "duv",
+   "source_id": "139141",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139141",
+   "end_date": "2027-02-14",
+   "country": "SE",
+   "city": "Sölvesborg",
+   "lat": 56.05205,
+   "lon": 14.57525,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139141",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139141",
+     "id": "6cdaf9b5cc9d"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "6cdaf9b5cc9d"
+  },
+  {
    "name": "6th West Seattle Beach Run - Fat Ass",
    "start_date": "2027-02-14",
    "source": "duv",
@@ -24292,6 +24530,44 @@
    ],
    "fetched_at": "2026-10-25T08:28:18+00:00",
    "id": "1110bba14b08"
+  },
+  {
+   "name": "Carrera 10K WERUN Parla",
+   "start_date": "2027-02-14",
+   "source": "intervals",
+   "source_id": "15488",
+   "source_url": "https://www.intervals.icu/events/15488/",
+   "end_date": "2027-02-14",
+   "country": "ES",
+   "city": "Madrid",
+   "lat": 40.4165,
+   "lon": -3.70256,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15488",
+     "source_url": "https://www.intervals.icu/events/15488/",
+     "id": "ac6402e2b251"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "ac6402e2b251"
   },
   {
    "name": "Carrera atletica del campo",
@@ -25441,6 +25717,39 @@
    "id": "4ef2c92c6c66"
   },
   {
+   "name": "18 Karlstad 6-timmars",
+   "start_date": "2027-02-20",
+   "source": "duv",
+   "source_id": "139140",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139140",
+   "end_date": "2027-02-20",
+   "country": "SE",
+   "city": "Karlstad",
+   "lat": 59.3793,
+   "lon": 13.50357,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139140",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139140",
+     "id": "f78382c916df"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "f78382c916df"
+  },
+  {
    "name": "18th Beast of Burden Winter",
    "start_date": "2027-02-20",
    "source": "duv",
@@ -25637,44 +25946,6 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "e34c4881dd28"
-  },
-  {
-   "name": "21st The Reverse Ring 71-mile Run",
-   "start_date": "2027-02-20",
-   "source": "duv",
-   "source_id": "130744",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130744",
-   "end_date": "2027-02-21",
-   "country": "US",
-   "city": "Front Royal",
-   "lat": 38.91817,
-   "lon": -78.19444,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 114.3,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "130744",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130744",
-     "id": "c66525aa4886"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "c66525aa4886"
   },
   {
    "name": "22nd Run Toto Run Psycho Wyco 50K",
@@ -26629,6 +26900,50 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "a9820b0c1acb"
+  },
+  {
+   "name": "Reverse Ring",
+   "start_date": "2027-02-20",
+   "source": "intervals",
+   "source_id": "15470",
+   "source_url": "https://www.intervals.icu/events/15470/",
+   "end_date": "2027-02-21",
+   "country": "US",
+   "city": "Strasburg",
+   "lat": 38.98872,
+   "lon": -78.35862,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 114.3,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15470",
+     "source_url": "https://www.intervals.icu/events/15470/",
+     "id": "20355542e64e"
+    },
+    {
+     "source": "duv",
+     "source_id": "130744",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=130744",
+     "id": "c66525aa4886"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "20355542e64e"
   },
   {
    "name": "Run The Lighthouse 50km",
@@ -30697,6 +31012,44 @@
    "id": "ca6efbdec081"
   },
   {
+   "name": "5 the gax walkærle noctum",
+   "start_date": "2027-03-05",
+   "source": "duv",
+   "source_id": "139143",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139143",
+   "end_date": "2027-03-05",
+   "country": "SE",
+   "city": "Lund",
+   "lat": 55.70584,
+   "lon": 13.19321,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 80.5,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139143",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139143",
+     "id": "994f5f63d094"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "994f5f63d094"
+  },
+  {
    "name": "6th 4TUL 100km Warrior",
    "start_date": "2027-03-05",
    "source": "duv",
@@ -30967,6 +31320,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "4bef3feaea19"
+  },
+  {
+   "name": "10k",
+   "start_date": "2027-03-06",
+   "source": "intervals",
+   "source_id": "15495",
+   "source_url": "https://www.intervals.icu/events/15495/",
+   "end_date": "2027-03-06",
+   "country": "ES",
+   "city": "Bizkaia",
+   "lat": null,
+   "lon": null,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15495",
+     "source_url": "https://www.intervals.icu/events/15495/",
+     "id": "6f172f76cfdb"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "6f172f76cfdb"
   },
   {
    "name": "11th Swamp Fox Ultra",
@@ -31786,6 +32177,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "c1fba4bea254"
+  },
+  {
+   "name": "22 Skövde 6-timmars",
+   "start_date": "2027-03-06",
+   "source": "duv",
+   "source_id": "139135",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139135",
+   "end_date": "2027-03-06",
+   "country": "SE",
+   "city": "Skövde",
+   "lat": 58.39118,
+   "lon": 13.84506,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139135",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139135",
+     "id": "fb0fa8ac7287"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "fb0fa8ac7287"
   },
   {
    "name": "22nd Seneca Creek Greenway Trail 50k",
@@ -33465,6 +33889,56 @@
    "id": "fcd207201985"
   },
   {
+   "name": "6 Lapland Arctic Ultra - 500 km",
+   "start_date": "2027-03-07",
+   "source": "duv",
+   "source_id": "139136",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139136",
+   "end_date": "2027-03-07",
+   "country": "SE",
+   "city": "Överkalix",
+   "lat": 66.32754,
+   "lon": 22.84414,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 85.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 185.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 500.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139136",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139136",
+     "id": "63ad602df3ff"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "63ad602df3ff"
+  },
+  {
    "name": "9. Dreilinden Ultra-Lauf",
    "start_date": "2027-03-07",
    "source": "duv",
@@ -33646,6 +34120,44 @@
    ],
    "fetched_at": "2026-11-27T12:27:01+00:00",
    "id": "136ac12e9ac0"
+  },
+  {
+   "name": "Carrera 21k Run&Walk Illescas",
+   "start_date": "2027-03-07",
+   "source": "intervals",
+   "source_id": "15489",
+   "source_url": "https://www.intervals.icu/events/15489/",
+   "end_date": "2027-03-07",
+   "country": "ES",
+   "city": "Avenida del Ferial",
+   "lat": 40.12213,
+   "lon": -3.84704,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 21.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15489",
+     "source_url": "https://www.intervals.icu/events/15489/",
+     "id": "db826af1d007"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "db826af1d007"
   },
   {
    "name": "EDP LISBON HALF MARATHON",
@@ -34617,6 +35129,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "46e26e3f0879"
+  },
+  {
+   "name": "Backyard Ultra Weesp",
+   "start_date": "2027-03-12",
+   "source": "duv",
+   "source_id": "139163",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139163",
+   "end_date": "2027-03-15",
+   "country": "NL",
+   "city": "Weesp",
+   "lat": 52.3075,
+   "lon": 5.04167,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139163",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139163",
+     "id": "09b6945aa5f9"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "09b6945aa5f9"
   },
   {
    "name": "11. Ultra im Hönnetal",
@@ -37678,6 +38223,44 @@
    "id": "4974054f35cb"
   },
   {
+   "name": "Vienna City Marathon",
+   "start_date": "2027-03-18",
+   "source": "intervals",
+   "source_id": "15492",
+   "source_url": "https://www.intervals.icu/events/15492/",
+   "end_date": "2027-03-18",
+   "country": "AT",
+   "city": "Vienna",
+   "lat": 48.20849,
+   "lon": 16.37208,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 42.195,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15492",
+     "source_url": "https://www.intervals.icu/events/15492/",
+     "id": "424202157c24"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "424202157c24"
+  },
+  {
    "name": "11th Pirate's Cove",
    "start_date": "2027-03-19",
    "source": "duv",
@@ -38809,6 +39392,48 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "492b6be88c05"
+  },
+  {
+   "name": "27 Ursvik Ultra",
+   "start_date": "2027-03-20",
+   "source": "duv",
+   "source_id": "139133",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139133",
+   "end_date": "2027-03-20",
+   "country": "SE",
+   "city": "Ursvik",
+   "lat": 64.71261,
+   "lon": 21.1658,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 45.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 75.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139133",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139133",
+     "id": "58f057517692"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "58f057517692"
   },
   {
    "name": "28th Grasslands",
@@ -42010,6 +42635,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "982006e14c6c"
+  },
+  {
+   "name": "Trail des tranchées",
+   "start_date": "2027-03-21",
+   "source": "intervals",
+   "source_id": "15478",
+   "source_url": "https://www.intervals.icu/events/15478/",
+   "end_date": "2027-03-21",
+   "country": "FR",
+   "city": "Verdun",
+   "lat": 49.15964,
+   "lon": 5.3829,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15478",
+     "source_url": "https://www.intervals.icu/events/15478/",
+     "id": "64427d9b50e5"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "64427d9b50e5"
   },
   {
    "name": "Wilmslow 10k",
@@ -45583,6 +46241,39 @@
    "id": "e2135017863f"
   },
   {
+   "name": "8th WTF Backyard Ultra",
+   "start_date": "2027-04-03",
+   "source": "duv",
+   "source_id": "139152",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139152",
+   "end_date": "2027-04-11",
+   "country": "SE",
+   "city": "Lindås",
+   "lat": null,
+   "lon": null,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139152",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139152",
+     "id": "d7054eb55c72"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "d7054eb55c72"
+  },
+  {
    "name": "ADIDAS Premiärmilen",
    "start_date": "2027-04-03",
    "source": "intervals",
@@ -47791,6 +48482,44 @@
    "id": "a23b567d4517"
   },
   {
+   "name": "10k",
+   "start_date": "2027-04-10",
+   "source": "intervals",
+   "source_id": "15496",
+   "source_url": "https://www.intervals.icu/events/15496/",
+   "end_date": "2027-04-10",
+   "country": "ES",
+   "city": "Cantabria",
+   "lat": null,
+   "lon": null,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15496",
+     "source_url": "https://www.intervals.icu/events/15496/",
+     "id": "23efab15e76e"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "23efab15e76e"
+  },
+  {
    "name": "10th 800 Heroes - Lanyu",
    "start_date": "2027-04-10",
    "source": "duv",
@@ -48746,6 +49475,44 @@
    ],
    "fetched_at": "2026-12-05T12:01:24+00:00",
    "id": "29af4939920e"
+  },
+  {
+   "name": "5 Tjust Trail Run",
+   "start_date": "2027-04-10",
+   "source": "duv",
+   "source_id": "139155",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139155",
+   "end_date": "2027-04-10",
+   "country": "SE",
+   "city": "Västervik",
+   "lat": 57.7584,
+   "lon": 16.63733,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 46.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139155",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139155",
+     "id": "67a096d6921d"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "67a096d6921d"
   },
   {
    "name": "5th James River Trail Runs",
@@ -49734,6 +50501,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "28bafbf757b8"
+  },
+  {
+   "name": "Österlen Spring Trail - ÖST Ultra 60k",
+   "start_date": "2027-04-10",
+   "source": "duv",
+   "source_id": "139154",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139154",
+   "end_date": "2027-04-10",
+   "country": "SE",
+   "city": "Simrishamn",
+   "lat": 55.55653,
+   "lon": 14.35037,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 60.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139154",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139154",
+     "id": "b5714fc726d6"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "b5714fc726d6"
   },
   {
    "name": "Österlen Spring Trail 22K Fogarolli",
@@ -50886,6 +51691,170 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "4403ada7f978"
+  },
+  {
+   "name": "18. MIUT Advanced 85K - Madeira Island Ultra",
+   "start_date": "2027-04-14",
+   "source": "duv",
+   "source_id": "139179",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139179",
+   "end_date": "2027-04-15",
+   "country": "PT",
+   "city": "Sao Vicente",
+   "lat": 32.79673,
+   "lon": -17.04323,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 77.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139179",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139179",
+     "id": "78621ea1524f"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "78621ea1524f"
+  },
+  {
+   "name": "18. MIUT Discover 60K - Madeira Island Ultra Trail",
+   "start_date": "2027-04-14",
+   "source": "duv",
+   "source_id": "139178",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139178",
+   "end_date": "2027-04-14",
+   "country": "PT",
+   "city": "Boaventura",
+   "lat": 32.81846,
+   "lon": -16.97268,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 56.4,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139178",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139178",
+     "id": "807df6244725"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "807df6244725"
+  },
+  {
+   "name": "18. MIUT Legend 115K - Madeira Island Ultra Trail",
+   "start_date": "2027-04-14",
+   "source": "duv",
+   "source_id": "139165",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139165",
+   "end_date": "2027-04-15",
+   "country": "PT",
+   "city": "Porto Moniz",
+   "lat": 32.86681,
+   "lon": -17.16667,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 109.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139165",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139165",
+     "id": "b2bebd6277af"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "b2bebd6277af"
+  },
+  {
+   "name": "12 Tyresö Extreme Challenge (TEC) - 200 miles",
+   "start_date": "2027-04-16",
+   "source": "duv",
+   "source_id": "139150",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139150",
+   "end_date": "2027-04-18",
+   "country": "SE",
+   "city": "Tyresö",
+   "lat": null,
+   "lon": null,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 46.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 80.5,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 160.9,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 321.9,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139150",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139150",
+     "id": "85aaea011043"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "85aaea011043"
   },
   {
    "name": "12th RUN4Kids",
@@ -53463,6 +54432,77 @@
    ],
    "fetched_at": "2026-11-09T11:37:20+00:00",
    "id": "52512ba997ec"
+  },
+  {
+   "name": "Hyner 50k",
+   "start_date": "2027-04-17",
+   "source": "intervals",
+   "source_id": "15469",
+   "source_url": "https://www.intervals.icu/events/15469/",
+   "end_date": "2027-04-17",
+   "country": "US",
+   "city": "Hyner",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15469",
+     "source_url": "https://www.intervals.icu/events/15469/",
+     "id": "b872af0cdad4"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "b872af0cdad4"
+  },
+  {
+   "name": "Knallens Backyard Ultra",
+   "start_date": "2027-04-17",
+   "source": "duv",
+   "source_id": "139153",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139153",
+   "end_date": "2027-04-17",
+   "country": "SE",
+   "city": "Borås",
+   "lat": 57.72101,
+   "lon": 12.9401,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139153",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139153",
+     "id": "9ba642aaf670"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "9ba642aaf670"
   },
   {
    "name": "Runforestrun Hart van Drenthe",
@@ -57071,6 +58111,44 @@
    "id": "9dadd72c0470"
   },
   {
+   "name": "7. DonnersbergTrail",
+   "start_date": "2027-04-24",
+   "source": "duv",
+   "source_id": "139182",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139182",
+   "end_date": "2027-04-24",
+   "country": "DE",
+   "city": "Imsbach",
+   "lat": 49.58333,
+   "lon": 7.88333,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 47.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139182",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139182",
+     "id": "48407097788f"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "48407097788f"
+  },
+  {
    "name": "7th Childish Nonsense 50",
    "start_date": "2027-04-24",
    "source": "duv",
@@ -58102,6 +59180,44 @@
    ],
    "fetched_at": "2026-11-30T13:46:35+00:00",
    "id": "2b3d9dcbcfa4"
+  },
+  {
+   "name": "2. X100 Rund um Münster Ultramarathon",
+   "start_date": "2027-04-25",
+   "source": "duv",
+   "source_id": "139181",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139181",
+   "end_date": "2027-04-25",
+   "country": "DE",
+   "city": "Münster",
+   "lat": 51.96236,
+   "lon": 7.62571,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 59.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139181",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139181",
+     "id": "20c07bd7b2ee"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "20c07bd7b2ee"
   },
   {
    "name": "20km de Lausanne",
@@ -62197,6 +63313,44 @@
    "id": "aea5aea0d73e"
   },
   {
+   "name": "Jura Swiss Trail",
+   "start_date": "2027-05-01",
+   "source": "duv",
+   "source_id": "139177",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139177",
+   "end_date": "2027-05-01",
+   "country": "CH",
+   "city": "Baulmes",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 55.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139177",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139177",
+     "id": "bcf8f83d37ff"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "bcf8f83d37ff"
+  },
+  {
    "name": "Katowice Night Half Marathon",
    "start_date": "2027-05-01",
    "source": "intervals",
@@ -62272,6 +63426,48 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "56bd048b4ad2"
+  },
+  {
+   "name": "SILLY HILLY Trail Fest 2027",
+   "start_date": "2027-05-01",
+   "source": "duv",
+   "source_id": "139158",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139158",
+   "end_date": "2027-05-01",
+   "country": "SE",
+   "city": "Väsjöbacken",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 54.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 81.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139158",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139158",
+     "id": "9c859ea9e649"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "9c859ea9e649"
   },
   {
    "name": "Semi Marathon de l'Arche",
@@ -63683,6 +64879,56 @@
    "id": "3932ffefc98f"
   },
   {
+   "name": "16. Bielersee XXL 200 km",
+   "start_date": "2027-05-05",
+   "source": "duv",
+   "source_id": "139174",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139174",
+   "end_date": "2027-05-08",
+   "country": "CH",
+   "city": "Nidau",
+   "lat": 47.12545,
+   "lon": 7.24033,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 120.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 160.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 200.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139174",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139174",
+     "id": "572d65c6d851"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "572d65c6d851"
+  },
+  {
    "name": "6. Pallas 67 Ultrameerdaagse",
    "start_date": "2027-05-05",
    "source": "duv",
@@ -64081,9 +65327,9 @@
    "name": "Viadal Ultra 6h",
    "start_date": "2027-05-06",
    "source": "duv",
-   "source_id": "138956",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138956",
-   "end_date": "2027-05-06",
+   "source_id": "139144",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139144",
+   "end_date": "2027-05-08",
    "country": "SE",
    "city": "Förslöv",
    "lat": 56.35,
@@ -64102,13 +65348,13 @@
    "sources": [
     {
      "source": "duv",
-     "source_id": "138956",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=138956",
-     "id": "88ca858dbdae"
+     "source_id": "139144",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139144",
+     "id": "b30b7d7a3c7a"
     }
    ],
-   "fetched_at": "2026-12-06T11:58:59+00:00",
-   "id": "88ca858dbdae"
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "b30b7d7a3c7a"
   },
   {
    "name": "13th Mt Rinjani Ultra",
@@ -69620,6 +70866,44 @@
    "id": "13a704d88cda"
   },
   {
+   "name": "4. Thunersee Ultramarathon",
+   "start_date": "2027-05-15",
+   "source": "duv",
+   "source_id": "139166",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139166",
+   "end_date": "2027-05-15",
+   "country": "CH",
+   "city": "Thun",
+   "lat": 46.75118,
+   "lon": 7.62166,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 60.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139166",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139166",
+     "id": "66df35a9ddb7"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "66df35a9ddb7"
+  },
+  {
    "name": "4th Butterfield Backyard",
    "start_date": "2027-05-15",
    "source": "duv",
@@ -73955,11 +75239,15 @@
    "city": "Outeniqua Stadium",
    "lat": -33.963,
    "lon": 22.46173,
-   "discipline": "trail",
+   "discipline": "road",
    "distances": [
     {
-     "km": 11.0,
-     "elevation_gain_m": 260
+     "km": 11.9,
+     "elevation_gain_m": 312
+    },
+    {
+     "km": 17.0,
+     "elevation_gain_m": 683
     },
     {
      "km": 25.0,
@@ -74013,7 +75301,7 @@
      "id": "8c3895aa0d2a"
     }
    ],
-   "fetched_at": "2026-11-11T11:02:01+00:00",
+   "fetched_at": "2026-12-09T16:50:13+00:00",
    "id": "1ffd0e758f75"
   },
   {
@@ -76378,6 +77666,44 @@
    "id": "0cc5d12240cf"
   },
   {
+   "name": "Xtratrail Lavaux",
+   "start_date": "2027-05-30",
+   "source": "duv",
+   "source_id": "139176",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139176",
+   "end_date": "2027-05-30",
+   "country": "CH",
+   "city": "Lutry",
+   "lat": 46.50241,
+   "lon": 6.68647,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139176",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139176",
+     "id": "33f42d8fde6d"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "33f42d8fde6d"
+  },
+  {
    "name": "San Diego Trail Marathon",
    "start_date": "2027-06-01",
    "source": "intervals",
@@ -76493,6 +77819,56 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "55c36159d2b2"
+  },
+  {
+   "name": "2ème Swiss Canyon Trail 100mi",
+   "start_date": "2027-06-04",
+   "source": "duv",
+   "source_id": "139167",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139167",
+   "end_date": "2027-06-06",
+   "country": "CH",
+   "city": "Couvet",
+   "lat": 46.92525,
+   "lon": 6.6327,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 52.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 83.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 114.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 168.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139167",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139167",
+     "id": "8dcadc5152bb"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "8dcadc5152bb"
   },
   {
    "name": "4th MoMoFo 100k",
@@ -79477,6 +80853,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "054b65804b4e"
+  },
+  {
+   "name": "Worlds End 100k",
+   "start_date": "2027-06-05",
+   "source": "intervals",
+   "source_id": "15472",
+   "source_url": "https://www.intervals.icu/events/15472/",
+   "end_date": "2027-06-05",
+   "country": "US",
+   "city": "Forksville",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 100.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15472",
+     "source_url": "https://www.intervals.icu/events/15472/",
+     "id": "b53935a07bc7"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "b53935a07bc7"
   },
   {
    "name": "mozart 100 by UTMB",
@@ -82726,6 +84140,39 @@
    "id": "c659757ec52e"
   },
   {
+   "name": "Champman L",
+   "start_date": "2027-06-13",
+   "source": "intervals",
+   "source_id": "15464",
+   "source_url": "https://www.intervals.icu/events/15464/",
+   "end_date": "2027-06-13",
+   "country": "FR",
+   "city": "Épernay",
+   "lat": 49.04,
+   "lon": 3.95922,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15464",
+     "source_url": "https://www.intervals.icu/events/15464/",
+     "id": "e9678b207033"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "e9678b207033"
+  },
+  {
    "name": "Chester Triathlon",
    "start_date": "2027-06-13",
    "source": "intervals",
@@ -85075,6 +86522,44 @@
    ],
    "fetched_at": "2026-11-30T13:46:35+00:00",
    "id": "9452c4f6901e"
+  },
+  {
+   "name": "Vucko Trail Red 60k",
+   "start_date": "2027-06-19",
+   "source": "intervals",
+   "source_id": "15473",
+   "source_url": "https://www.intervals.icu/events/15473/",
+   "end_date": "2027-06-19",
+   "country": "BA",
+   "city": "Gornja Presjenica",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 60.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15473",
+     "source_url": "https://www.intervals.icu/events/15473/",
+     "id": "bf853c1f523e"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "bf853c1f523e"
   },
   {
    "name": "Zugspitz Leutasch Trail",
@@ -87596,6 +89081,44 @@
    ],
    "fetched_at": "2026-10-24T08:10:25+00:00",
    "id": "3545f1890dca"
+  },
+  {
+   "name": "Lungauer Tauern Krone Challenge - Fanningbergtrail",
+   "start_date": "2027-06-26",
+   "source": "duv",
+   "source_id": "139164",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139164",
+   "end_date": "2027-06-26",
+   "country": "AT",
+   "city": "Tamsweg",
+   "lat": 47.12808,
+   "lon": 13.81102,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 45.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139164",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139164",
+     "id": "68c42eea7607"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "68c42eea7607"
   },
   {
    "name": "Marathon du Mont Blanc",
@@ -93360,7 +94883,7 @@
     },
     {
      "km": 35.0,
-     "elevation_gain_m": 1700
+     "elevation_gain_m": 1800
     },
     {
      "km": 43.0,
@@ -93398,7 +94921,7 @@
      "id": "92cc4bc9f9b4"
     }
    ],
-   "fetched_at": "2026-12-07T13:33:24+00:00",
+   "fetched_at": "2026-12-09T16:50:13+00:00",
    "id": "50c88a6c4021"
   },
   {
@@ -96872,6 +98395,48 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "392b09a4192d"
+  },
+  {
+   "name": "10. Lengericher Ultratrail",
+   "start_date": "2027-07-25",
+   "source": "duv",
+   "source_id": "139161",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139161",
+   "end_date": "2027-07-25",
+   "country": "DE",
+   "city": "Lengerich",
+   "lat": 52.18601,
+   "lon": 7.85937,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 46.0,
+     "elevation_gain_m": null
+    },
+    {
+     "km": 69.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139161",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139161",
+     "id": "a31495b1c7bf"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "a31495b1c7bf"
   },
   {
    "name": "10th The Divide 50",
@@ -101251,44 +102816,6 @@
    "id": "cebf192bf448"
   },
   {
-   "name": "13th Eastern States 100 Mile",
-   "start_date": "2027-08-14",
-   "source": "duv",
-   "source_id": "136287",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=136287",
-   "end_date": "2027-08-15",
-   "country": "US",
-   "city": "Waterville",
-   "lat": 33.81696,
-   "lon": -118.03729,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 160.9,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "136287",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=136287",
-     "id": "b73ad32baa4b"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "b73ad32baa4b"
-  },
-  {
    "name": "13th Skyline Mountain Marathon 55K",
    "start_date": "2027-08-14",
    "source": "duv",
@@ -102248,6 +103775,50 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "a68c92ae38a4"
+  },
+  {
+   "name": "Eastern States 100M",
+   "start_date": "2027-08-14",
+   "source": "intervals",
+   "source_id": "15467",
+   "source_url": "https://www.intervals.icu/events/15467/",
+   "end_date": "2027-08-15",
+   "country": "US",
+   "city": "Waterville",
+   "lat": 33.81696,
+   "lon": -118.03729,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 160.9,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15467",
+     "source_url": "https://www.intervals.icu/events/15467/",
+     "id": "56d8f73933f1"
+    },
+    {
+     "source": "duv",
+     "source_id": "136287",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=136287",
+     "id": "b73ad32baa4b"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "56d8f73933f1"
   },
   {
    "name": "Karnisches Ungetüm",
@@ -107479,8 +109050,8 @@
    "name": "Adidas Terrex Infinite Trails 60K",
    "start_date": "2027-09-04",
    "source": "duv",
-   "source_id": "135608",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135608",
+   "source_id": "139160",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139160",
    "end_date": "2027-09-04",
    "country": "AT",
    "city": "Bad Hofgastein",
@@ -107505,13 +109076,13 @@
    "sources": [
     {
      "source": "duv",
-     "source_id": "135608",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135608",
-     "id": "e6643f83013c"
+     "source_id": "139160",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139160",
+     "id": "b3342fe9f124"
     }
    ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "e6643f83013c"
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "b3342fe9f124"
   },
   {
    "name": "Castle Triathlon Malbork",
@@ -107940,6 +109511,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "2096850914f6"
+  },
+  {
+   "name": "Ironman 70.3 Maastricht-Limburg",
+   "start_date": "2027-09-05",
+   "source": "intervals",
+   "source_id": "15468",
+   "source_url": "https://www.intervals.icu/events/15468/",
+   "end_date": "2027-09-05",
+   "country": "NL",
+   "city": "Maastricht",
+   "lat": 50.84833,
+   "lon": 5.68889,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15468",
+     "source_url": "https://www.intervals.icu/events/15468/",
+     "id": "f35c0dc22987"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "f35c0dc22987"
   },
   {
    "name": "The Big Half",
@@ -109996,6 +111600,39 @@
    "id": "4fcda189423a"
   },
   {
+   "name": "Triathlon de la cote d'émeraude",
+   "start_date": "2027-09-11",
+   "source": "intervals",
+   "source_id": "15465",
+   "source_url": "https://www.intervals.icu/events/15465/",
+   "end_date": "2027-09-11",
+   "country": "FR",
+   "city": "Saint-Lunaire",
+   "lat": 48.63433,
+   "lon": -2.10939,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15465",
+     "source_url": "https://www.intervals.icu/events/15465/",
+     "id": "daf422ab9017"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "daf422ab9017"
+  },
+  {
    "name": "Ultramarsch Südheide",
    "start_date": "2027-09-11",
    "source": "duv",
@@ -111086,7 +112723,7 @@
     },
     {
      "km": 69.0,
-     "elevation_gain_m": 3500
+     "elevation_gain_m": 3600
     },
     {
      "km": 80.0,
@@ -111114,7 +112751,7 @@
      "id": "8cbbc61acc8a"
     }
    ],
-   "fetched_at": "2026-12-08T14:31:12+00:00",
+   "fetched_at": "2026-12-09T16:50:13+00:00",
    "id": "8cbbc61acc8a"
   },
   {
@@ -117056,6 +118693,44 @@
    "id": "5db647ba7262"
   },
   {
+   "name": "Black Forest 100k",
+   "start_date": "2027-10-03",
+   "source": "intervals",
+   "source_id": "15471",
+   "source_url": "https://www.intervals.icu/events/15471/",
+   "end_date": "2027-10-03",
+   "country": "US",
+   "city": "North Bend",
+   "lat": 43.4065,
+   "lon": -124.22428,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 100.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15471",
+     "source_url": "https://www.intervals.icu/events/15471/",
+     "id": "343a32faa463"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "343a32faa463"
+  },
+  {
    "name": "Generali Köln Marathon",
    "start_date": "2027-10-03",
    "source": "intervals",
@@ -119750,6 +121425,44 @@
    "id": "0843e4053fa3"
   },
   {
+   "name": "2. Unique Trail Lanzarote",
+   "start_date": "2027-10-16",
+   "source": "duv",
+   "source_id": "135700",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135700",
+   "end_date": "2027-10-16",
+   "country": "ES",
+   "city": "La Geria",
+   "lat": 41.57868,
+   "lon": -4.87663,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 67.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "135700",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135700",
+     "id": "afea74bef1cf"
+    }
+   ],
+   "fetched_at": "2026-12-09T16:50:13+00:00",
+   "id": "afea74bef1cf"
+  },
+  {
    "name": "2nd Black Mountain Ultra",
    "start_date": "2027-10-16",
    "source": "duv",
@@ -120303,44 +122016,6 @@
    ],
    "fetched_at": "2026-11-26T12:40:16+00:00",
    "id": "c4329b601225"
-  },
-  {
-   "name": "Unique Trail Lanzarote",
-   "start_date": "2027-10-17",
-   "source": "duv",
-   "source_id": "135700",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135700",
-   "end_date": "2027-10-17",
-   "country": "ES",
-   "city": "Lanzarote",
-   "lat": null,
-   "lon": null,
-   "discipline": "trail",
-   "distances": [
-    {
-     "km": 67.0,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "europe"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "135700",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=135700",
-     "id": "afea74bef1cf"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "afea74bef1cf"
   },
   {
    "name": "12th Endless Mile - 6 Hour Race",
@@ -123645,8 +125320,8 @@
      "elevation_gain_m": 985
     },
     {
-     "km": 35.0,
-     "elevation_gain_m": 1425
+     "km": 37.0,
+     "elevation_gain_m": 1500
     },
     {
      "km": 57.5,
@@ -123678,7 +125353,7 @@
      "id": "9c1211707d7a"
     }
    ],
-   "fetched_at": "2026-12-04T04:21:53+00:00",
+   "fetched_at": "2026-12-09T16:50:13+00:00",
    "id": "9c1211707d7a"
   },
   {
