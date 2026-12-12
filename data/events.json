@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-11T19:44:44+00:00",
+ "generated_at": "2026-12-12T18:23:53+00:00",
  "sources": {
   "traillab": {
    "status": "ok",
    "count": 3,
-   "fetched_at": "2026-12-11T19:40:28+00:00"
+   "fetched_at": "2026-12-12T18:19:33+00:00"
   },
   "utmb": {
    "status": "ok",
    "count": 61,
-   "fetched_at": "2026-12-11T19:40:28+00:00"
+   "fetched_at": "2026-12-12T18:19:33+00:00"
   },
   "intervals": {
    "status": "ok",
-   "count": 1038,
-   "fetched_at": "2026-12-11T19:40:28+00:00"
+   "count": 1046,
+   "fetched_at": "2026-12-12T18:19:33+00:00"
   },
   "duv": {
    "status": "ok",
    "count": 2503,
-   "fetched_at": "2026-12-11T19:40:28+00:00"
+   "fetched_at": "2026-12-12T18:19:33+00:00"
   }
  },
  "events": [
@@ -274,78 +274,6 @@
    ],
    "fetched_at": "2026-11-24T13:47:32+00:00",
    "id": "52820a13c90f"
-  },
-  {
-   "name": "9th Last One Standing Ultra Marathon",
-   "start_date": "2026-12-11",
-   "source": "duv",
-   "source_id": "126519",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=126519",
-   "end_date": "2026-12-12",
-   "country": "US",
-   "city": "Saint George",
-   "lat": 37.10415,
-   "lon": -113.58412,
-   "discipline": "ultra",
-   "distances": [],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "126519",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=126519",
-     "id": "ae781fe1a52e"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "ae781fe1a52e"
-  },
-  {
-   "name": "Oman by UTMB 50K Skyward Canyon",
-   "start_date": "2026-12-11",
-   "source": "intervals",
-   "source_id": "13090",
-   "source_url": "https://www.intervals.icu/events/13090/",
-   "end_date": "2026-12-11",
-   "country": "OM",
-   "city": null,
-   "lat": null,
-   "lon": null,
-   "discipline": "sky",
-   "distances": [
-    {
-     "km": 50.0,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "asia",
-    "middle-east"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "13090",
-     "source_url": "https://www.intervals.icu/events/13090/",
-     "id": "e2df7c85c895"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "e2df7c85c895"
   },
   {
    "name": "1. Rund um den Langenberg Ultra",
@@ -10721,6 +10649,39 @@
    "id": "26759dac51ab"
   },
   {
+   "name": "GTR TRAIL RACE",
+   "start_date": "2027-01-02",
+   "source": "intervals",
+   "source_id": "15563",
+   "source_url": "https://www.intervals.icu/events/15563/",
+   "end_date": "2027-01-02",
+   "country": "US",
+   "city": "Muskogee",
+   "lat": 35.74788,
+   "lon": -95.36969,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15563",
+     "source_url": "https://www.intervals.icu/events/15563/",
+     "id": "389bb70c257d"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "389bb70c257d"
+  },
+  {
    "name": "Iron Horse",
    "start_date": "2027-01-02",
    "source": "duv",
@@ -18802,6 +18763,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "b0d58f46e82a"
+  },
+  {
+   "name": "28 Meia Maratona Manuela Machado",
+   "start_date": "2027-01-24",
+   "source": "intervals",
+   "source_id": "15561",
+   "source_url": "https://www.intervals.icu/events/15561/",
+   "end_date": "2027-01-24",
+   "country": "PT",
+   "city": "Viana do Castelo",
+   "lat": 41.69323,
+   "lon": -8.83287,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15561",
+     "source_url": "https://www.intervals.icu/events/15561/",
+     "id": "e090d0458cf5"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "e090d0458cf5"
   },
   {
    "name": "2nd Columbia Trail Race",
@@ -28530,9 +28524,9 @@
    "source_url": "https://www.intervals.icu/events/15540/",
    "end_date": "2027-02-21",
    "country": "DO",
-   "city": null,
-   "lat": null,
-   "lon": null,
+   "city": "Santo Domingo",
+   "lat": 18.47186,
+   "lon": -69.89232,
    "discipline": "road",
    "distances": [],
    "registration": {
@@ -28552,7 +28546,7 @@
      "id": "9a6a1511e376"
     }
    ],
-   "fetched_at": "2026-12-11T19:40:28+00:00",
+   "fetched_at": "2026-12-12T18:19:33+00:00",
    "id": "9a6a1511e376"
   },
   {
@@ -49296,6 +49290,44 @@
    "id": "96da12eaadcf"
   },
   {
+   "name": "Ofit SDRun 5K 2027 - SDC Series",
+   "start_date": "2027-04-04",
+   "source": "intervals",
+   "source_id": "15550",
+   "source_url": "https://www.intervals.icu/events/15550/",
+   "end_date": "2027-04-04",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "lat": 18.47186,
+   "lon": -69.89232,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 5.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15550",
+     "source_url": "https://www.intervals.icu/events/15550/",
+     "id": "ad7986ba2a36"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "ad7986ba2a36"
+  },
+  {
    "name": "Omagh Half Marathon",
    "start_date": "2027-04-04",
    "source": "intervals",
@@ -61199,6 +61231,44 @@
    "id": "28337ccd1712"
   },
   {
+   "name": "Mudhen IPA 5K",
+   "start_date": "2027-04-24",
+   "source": "intervals",
+   "source_id": "15559",
+   "source_url": "https://www.intervals.icu/events/15559/",
+   "end_date": "2027-04-24",
+   "country": "US",
+   "city": "Wildwood",
+   "lat": 38.58283,
+   "lon": -90.6629,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 5.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15559",
+     "source_url": "https://www.intervals.icu/events/15559/",
+     "id": "f4b98a8f6c7b"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "f4b98a8f6c7b"
+  },
+  {
    "name": "Rab GAPA Trail",
    "start_date": "2027-04-24",
    "source": "intervals",
@@ -71054,6 +71124,44 @@
    "id": "3141a229e08e"
   },
   {
+   "name": "YMCA Bucks County Strong 5K",
+   "start_date": "2027-05-08",
+   "source": "intervals",
+   "source_id": "15558",
+   "source_url": "https://www.intervals.icu/events/15558/",
+   "end_date": "2027-05-08",
+   "country": "US",
+   "city": "Doylestown",
+   "lat": 40.31011,
+   "lon": -75.12989,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 5.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15558",
+     "source_url": "https://www.intervals.icu/events/15558/",
+     "id": "aafe5f3aa671"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "aafe5f3aa671"
+  },
+  {
    "name": "[OB2027] [ČP] [ŽA]",
    "start_date": "2027-05-08",
    "source": "intervals",
@@ -79506,6 +79614,44 @@
    "id": "d88f91e69ec7"
   },
   {
+   "name": "Borås Ultra Marathon 50km",
+   "start_date": "2027-05-29",
+   "source": "duv",
+   "source_id": "139421",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139421",
+   "end_date": "2027-05-29",
+   "country": "SE",
+   "city": "Borås",
+   "lat": 57.72101,
+   "lon": 12.9401,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139421",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139421",
+     "id": "da12bbbc3438"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "da12bbbc3438"
+  },
+  {
    "name": "Etappenlauf Schweizer Rhein",
    "start_date": "2027-05-29",
    "source": "duv",
@@ -83715,7 +83861,7 @@
     },
     {
      "km": 84.0,
-     "elevation_gain_m": 4800
+     "elevation_gain_m": 4400
     },
     {
      "km": 119.0,
@@ -83745,7 +83891,7 @@
      "id": "c33c7a76ef61"
     }
    ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
+   "fetched_at": "2026-12-12T18:19:33+00:00",
    "id": "becf072451a5"
   },
   {
@@ -94757,6 +94903,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "f4c39f6366fe"
+  },
+  {
+   "name": "Santo Domingo Corre 10K 2027 - SDC Series",
+   "start_date": "2027-07-04",
+   "source": "intervals",
+   "source_id": "15551",
+   "source_url": "https://www.intervals.icu/events/15551/",
+   "end_date": "2027-07-04",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "lat": 18.47186,
+   "lon": -69.89232,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15551",
+     "source_url": "https://www.intervals.icu/events/15551/",
+     "id": "162103f1d02e"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "162103f1d02e"
   },
   {
    "name": "18th Al Andalus Ultimate Trail",
@@ -108456,6 +108640,39 @@
    ],
    "fetched_at": "2026-12-11T19:40:28+00:00",
    "id": "e4d52bfde3c1"
+  },
+  {
+   "name": "Échappée Belle",
+   "start_date": "2027-08-20",
+   "source": "intervals",
+   "source_id": "15549",
+   "source_url": "https://www.intervals.icu/events/15549/",
+   "end_date": "2027-08-20",
+   "country": "FR",
+   "city": "Vizille",
+   "lat": 45.07819,
+   "lon": 5.77074,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15549",
+     "source_url": "https://www.intervals.icu/events/15549/",
+     "id": "cde6708ec6be"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "cde6708ec6be"
   },
   {
    "name": "1. Mops-Ultra Night Edition (MUNE)",
@@ -127287,6 +127504,39 @@
    "id": "4370e7583613"
   },
   {
+   "name": "Maratón de Santo Domingo 2027 - SDC Series",
+   "start_date": "2027-10-17",
+   "source": "intervals",
+   "source_id": "15552",
+   "source_url": "https://www.intervals.icu/events/15552/",
+   "end_date": "2027-10-17",
+   "country": "DO",
+   "city": "Santo Domingo",
+   "lat": 18.47186,
+   "lon": -69.89232,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15552",
+     "source_url": "https://www.intervals.icu/events/15552/",
+     "id": "fb1333b6e695"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "fb1333b6e695"
+  },
+  {
    "name": "Palma Marathon",
    "start_date": "2027-10-17",
    "source": "intervals",
@@ -130909,7 +131159,7 @@
     }
    ],
    "registration": {
-    "status": "closed",
+    "status": "open",
     "opens": null,
     "closes": null,
     "url": "https://bariloche.utmb.world/"
@@ -130925,7 +131175,7 @@
      "id": "9c1211707d7a"
     }
    ],
-   "fetched_at": "2026-12-11T19:40:28+00:00",
+   "fetched_at": "2026-12-12T18:19:33+00:00",
    "id": "9c1211707d7a"
   },
   {
@@ -131456,6 +131706,44 @@
    ],
    "fetched_at": "2026-10-20T08:35:40+00:00",
    "id": "2f391fb9921f"
+  },
+  {
+   "name": "Maratón Monumental de Santiago 21K 2027",
+   "start_date": "2027-11-28",
+   "source": "intervals",
+   "source_id": "15553",
+   "source_url": "https://www.intervals.icu/events/15553/",
+   "end_date": "2027-11-28",
+   "country": "DO",
+   "city": "Santiago de los Caballeros",
+   "lat": 19.45036,
+   "lon": -70.69085,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 21.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15553",
+     "source_url": "https://www.intervals.icu/events/15553/",
+     "id": "4168a85a3711"
+    }
+   ],
+   "fetched_at": "2026-12-12T18:19:33+00:00",
+   "id": "4168a85a3711"
   },
   {
    "name": "17th TARC Fells Trail Ultra Winter 32 Mile",
