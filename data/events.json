@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-15T23:17:19+00:00",
+ "generated_at": "2026-12-16T14:31:36+00:00",
  "sources": {
   "traillab": {
    "status": "ok",
-   "count": 3,
-   "fetched_at": "2026-12-15T23:13:07+00:00"
+   "count": 0,
+   "fetched_at": "2026-12-16T14:27:38+00:00"
   },
   "utmb": {
    "status": "ok",
-   "count": 61,
-   "fetched_at": "2026-12-15T23:13:07+00:00"
+   "count": 59,
+   "fetched_at": "2026-12-16T14:27:38+00:00"
   },
   "intervals": {
    "status": "ok",
-   "count": 1036,
-   "fetched_at": "2026-12-15T23:13:07+00:00"
+   "count": 1046,
+   "fetched_at": "2026-12-16T14:27:38+00:00"
   },
   "duv": {
    "status": "ok",
    "count": 2551,
-   "fetched_at": "2026-12-15T23:13:07+00:00"
+   "fetched_at": "2026-12-16T14:27:38+00:00"
   }
  },
  "events": [
@@ -6037,6 +6037,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "54748d88894a"
+  },
+  {
+   "name": "Silvesterlauf Stuttgart-Weilimdorf",
+   "start_date": "2026-12-31",
+   "source": "intervals",
+   "source_id": "15643",
+   "source_url": "https://www.intervals.icu/events/15643/",
+   "end_date": "2026-12-31",
+   "country": "DE",
+   "city": "Stuttgart",
+   "lat": 48.78232,
+   "lon": 9.17702,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15643",
+     "source_url": "https://www.intervals.icu/events/15643/",
+     "id": "a0a0316cd289"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "a0a0316cd289"
   },
   {
    "name": "Spiridon Mainova Silvesterlauf",
@@ -18076,6 +18109,39 @@
    "id": "a6f99eb4fc29"
   },
   {
+   "name": "XII Maratona do Funchal 2027",
+   "start_date": "2027-01-31",
+   "source": "intervals",
+   "source_id": "15633",
+   "source_url": "https://www.intervals.icu/events/15633/",
+   "end_date": "2027-01-31",
+   "country": "PT",
+   "city": "Funchal",
+   "lat": 32.66568,
+   "lon": -16.92547,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15633",
+     "source_url": "https://www.intervals.icu/events/15633/",
+     "id": "ea89a7b4b876"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "ea89a7b4b876"
+  },
+  {
    "name": "11. Vier Türme Hamme Ultra mit Weyer Berg",
    "start_date": "2027-02-02",
    "source": "duv",
@@ -20407,6 +20473,39 @@
    ],
    "fetched_at": "2026-12-05T12:01:24+00:00",
    "id": "7580e74350b9"
+  },
+  {
+   "name": "Montepio Meia Maratona de Cascais",
+   "start_date": "2027-02-07",
+   "source": "intervals",
+   "source_id": "15637",
+   "source_url": "https://www.intervals.icu/events/15637/",
+   "end_date": "2027-02-07",
+   "country": "PT",
+   "city": "Кашкайш",
+   "lat": 38.69681,
+   "lon": -9.42147,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15637",
+     "source_url": "https://www.intervals.icu/events/15637/",
+     "id": "ff867083758e"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "ff867083758e"
   },
   {
    "name": "Rovigo in Love",
@@ -33765,6 +33864,39 @@
    "id": "7fddddc9ac0f"
   },
   {
+   "name": "Úpická desítka 2027",
+   "start_date": "2027-03-07",
+   "source": "intervals",
+   "source_id": "15638",
+   "source_url": "https://www.intervals.icu/events/15638/",
+   "end_date": "2027-03-07",
+   "country": "CZ",
+   "city": "Úpice",
+   "lat": 50.51237,
+   "lon": 16.01607,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15638",
+     "source_url": "https://www.intervals.icu/events/15638/",
+     "id": "a1702c66db64"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "a1702c66db64"
+  },
+  {
    "name": "Марафон",
    "start_date": "2027-03-07",
    "source": "intervals",
@@ -35924,6 +36056,39 @@
    ],
    "fetched_at": "2026-10-24T08:10:25+00:00",
    "id": "e988a546e753"
+  },
+  {
+   "name": "Quo Vadis 2027 - Vítání jara na Milešovce",
+   "start_date": "2027-03-13",
+   "source": "intervals",
+   "source_id": "15639",
+   "source_url": "https://www.intervals.icu/events/15639/",
+   "end_date": "2027-03-13",
+   "country": "CZ",
+   "city": "Ústí nad Labem",
+   "lat": 50.6607,
+   "lon": 14.03227,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15639",
+     "source_url": "https://www.intervals.icu/events/15639/",
+     "id": "ead32ac471b4"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "ead32ac471b4"
   },
   {
    "name": "RER 2027 48 Km",
@@ -40088,6 +40253,39 @@
    "id": "db4e5115a2f6"
   },
   {
+   "name": "COX 50",
+   "start_date": "2027-03-20",
+   "source": "intervals",
+   "source_id": "15640",
+   "source_url": "https://www.intervals.icu/events/15640/",
+   "end_date": "2027-03-20",
+   "country": "CZ",
+   "city": "Hejnice",
+   "lat": 50.8772,
+   "lon": 15.18168,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15640",
+     "source_url": "https://www.intervals.icu/events/15640/",
+     "id": "540ad15d7978"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "540ad15d7978"
+  },
+  {
    "name": "Castle to ​Castle",
    "start_date": "2027-03-20",
    "source": "duv",
@@ -41290,6 +41488,39 @@
    ],
    "fetched_at": "2026-10-26T08:59:39+00:00",
    "id": "ada826e0183d"
+  },
+  {
+   "name": "Deejay Ten",
+   "start_date": "2027-03-21",
+   "source": "intervals",
+   "source_id": "15634",
+   "source_url": "https://www.intervals.icu/events/15634/",
+   "end_date": "2027-03-21",
+   "country": "IT",
+   "city": "Metropolitan City of Turin",
+   "lat": 45.07049,
+   "lon": 7.68682,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15634",
+     "source_url": "https://www.intervals.icu/events/15634/",
+     "id": "ebd9f6b4c30b"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "ebd9f6b4c30b"
   },
   {
    "name": "Dogi's Half Marathon - 30^ edizione",
@@ -47247,6 +47478,39 @@
    "id": "5ccde9d71d98"
   },
   {
+   "name": "La Media de León",
+   "start_date": "2027-04-04",
+   "source": "intervals",
+   "source_id": "15642",
+   "source_url": "https://www.intervals.icu/events/15642/",
+   "end_date": "2027-04-04",
+   "country": "ES",
+   "city": "León",
+   "lat": 42.60003,
+   "lon": -5.57032,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15642",
+     "source_url": "https://www.intervals.icu/events/15642/",
+     "id": "44a37218ee95"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "44a37218ee95"
+  },
+  {
    "name": "Limassol Marathon",
    "start_date": "2027-04-04",
    "source": "intervals",
@@ -50610,6 +50874,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "6ac59d214cc0"
+  },
+  {
+   "name": "Stafeta Gorska 75km SOLO",
+   "start_date": "2027-04-10",
+   "source": "intervals",
+   "source_id": "15641",
+   "source_url": "https://www.intervals.icu/events/15641/",
+   "end_date": "2027-04-10",
+   "country": "PL",
+   "city": "Kudowa-Zdrój",
+   "lat": 50.44297,
+   "lon": 16.24397,
+   "discipline": "trail",
+   "distances": [
+    {
+     "km": 75.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15641",
+     "source_url": "https://www.intervals.icu/events/15641/",
+     "id": "f4655c2b0a40"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "f4655c2b0a40"
   },
   {
    "name": "Trail della Riva",
@@ -76129,6 +76431,39 @@
    "id": "10523f5b820d"
   },
   {
+   "name": "Deejay Ten",
+   "start_date": "2027-05-23",
+   "source": "intervals",
+   "source_id": "15635",
+   "source_url": "https://www.intervals.icu/events/15635/",
+   "end_date": "2027-05-23",
+   "country": "IT",
+   "city": "Province of Treviso",
+   "lat": 45.66673,
+   "lon": 12.2416,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15635",
+     "source_url": "https://www.intervals.icu/events/15635/",
+     "id": "2569deb69c1e"
+    }
+   ],
+   "fetched_at": "2026-12-16T14:27:38+00:00",
+   "id": "2569deb69c1e"
+  },
+  {
    "name": "Great West Run",
    "start_date": "2027-05-23",
    "source": "intervals",
@@ -84362,7 +84697,7 @@
    "id": "2cf0cdb40193"
   },
   {
-   "name": "6th Cursores Backyard Ultra",
+   "name": "7th Cursores Backyard Ultra",
    "start_date": "2027-06-11",
    "source": "duv",
    "source_id": "132311",
@@ -84391,7 +84726,7 @@
      "id": "b52d6d311091"
     }
    ],
-   "fetched_at": "2026-12-11T19:40:28+00:00",
+   "fetched_at": "2026-12-16T14:27:38+00:00",
    "id": "b52d6d311091"
   },
   {
@@ -110571,20 +110906,7 @@
    "lat": 45.92375,
    "lon": 6.86933,
    "discipline": "trail",
-   "distances": [
-    {
-     "km": 57.0,
-     "elevation_gain_m": 3500
-    },
-    {
-     "km": 101.0,
-     "elevation_gain_m": 6050
-    },
-    {
-     "km": 176.0,
-     "elevation_gain_m": 9900
-    }
-   ],
+   "distances": [],
    "registration": {
     "status": "upcoming",
     "opens": null,
@@ -110602,7 +110924,7 @@
      "id": "a3c2d2b6dfc7"
     }
    ],
-   "fetched_at": "2026-12-14T19:23:56+00:00",
+   "fetched_at": "2026-12-16T14:27:38+00:00",
    "id": "a3c2d2b6dfc7"
   },
   {
@@ -119839,7 +120161,7 @@
    "id": "8c9bf25ed748"
   },
   {
-   "name": "Perth Ultra Trail",
+   "name": "Ultra Perth Trail",
    "start_date": "2027-09-18",
    "source": "duv",
    "source_id": "139544",
@@ -119873,7 +120195,7 @@
      "id": "dd3487867dd3"
     }
    ],
-   "fetched_at": "2026-12-15T23:13:07+00:00",
+   "fetched_at": "2026-12-16T14:27:38+00:00",
    "id": "dd3487867dd3"
   },
   {
