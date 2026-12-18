@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-17T10:00:15+00:00",
+ "generated_at": "2026-12-18T09:44:41+00:00",
  "sources": {
   "traillab": {
    "status": "ok",
    "count": 3,
-   "fetched_at": "2026-12-17T09:55:54+00:00"
+   "fetched_at": "2026-12-18T09:40:24+00:00"
   },
   "utmb": {
    "status": "ok",
    "count": 60,
-   "fetched_at": "2026-12-17T09:55:54+00:00"
+   "fetched_at": "2026-12-18T09:40:24+00:00"
   },
   "intervals": {
    "status": "ok",
-   "count": 1056,
-   "fetched_at": "2026-12-17T09:55:54+00:00"
+   "count": 1064,
+   "fetched_at": "2026-12-18T09:40:24+00:00"
   },
   "duv": {
    "status": "ok",
-   "count": 2562,
-   "fetched_at": "2026-12-17T09:55:54+00:00"
+   "count": 2563,
+   "fetched_at": "2026-12-18T09:40:24+00:00"
   }
  },
  "events": [
@@ -4872,6 +4872,39 @@
    ],
    "fetched_at": "2026-11-24T13:47:32+00:00",
    "id": "0eb80a06cd8b"
+  },
+  {
+   "name": "35. Heddesheimer Silvesterlauf",
+   "start_date": "2026-12-31",
+   "source": "intervals",
+   "source_id": "15675",
+   "source_url": "https://www.intervals.icu/events/15675/",
+   "end_date": "2026-12-31",
+   "country": "DE",
+   "city": "Ahornstrasse",
+   "lat": null,
+   "lon": null,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15675",
+     "source_url": "https://www.intervals.icu/events/15675/",
+     "id": "4f60be7fb314"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "4f60be7fb314"
   },
   {
    "name": "42. Silvesterlauf Britzingen",
@@ -17919,6 +17952,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "9dbf05188f57"
+  },
+  {
+   "name": "MEDIA MARATON PUERTO DE SANTA MARIA",
+   "start_date": "2027-01-31",
+   "source": "intervals",
+   "source_id": "15680",
+   "source_url": "https://www.intervals.icu/events/15680/",
+   "end_date": "2027-01-31",
+   "country": "ES",
+   "city": "Cádiz",
+   "lat": 36.52672,
+   "lon": -6.2891,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15680",
+     "source_url": "https://www.intervals.icu/events/15680/",
+     "id": "b3146260747e"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "b3146260747e"
   },
   {
    "name": "Media Maraton Toro",
@@ -32202,6 +32268,44 @@
    "id": "c6690dce4e77"
   },
   {
+   "name": "Leprechaun Chase 10k",
+   "start_date": "2027-03-06",
+   "source": "intervals",
+   "source_id": "15684",
+   "source_url": "https://www.intervals.icu/events/15684/",
+   "end_date": "2027-03-06",
+   "country": "US",
+   "city": "Ashland",
+   "lat": 37.69465,
+   "lon": -122.11385,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 10.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15684",
+     "source_url": "https://www.intervals.icu/events/15684/",
+     "id": "0004abccb075"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "0004abccb075"
+  },
+  {
    "name": "Letecká stovka",
    "start_date": "2027-03-06",
    "source": "duv",
@@ -37652,6 +37756,39 @@
    "id": "812ddccfd356"
   },
   {
+   "name": "Urban Trail Lausanne",
+   "start_date": "2027-03-14",
+   "source": "intervals",
+   "source_id": "15674",
+   "source_url": "https://www.intervals.icu/events/15674/",
+   "end_date": "2027-03-14",
+   "country": "CH",
+   "city": "Lausanne",
+   "lat": 46.516,
+   "lon": 6.63282,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15674",
+     "source_url": "https://www.intervals.icu/events/15674/",
+     "id": "ea49234c5c3f"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "ea49234c5c3f"
+  },
+  {
    "name": "Warsaw half",
    "start_date": "2027-03-14",
    "source": "intervals",
@@ -41257,6 +41394,39 @@
    "id": "0c462da991ba"
   },
   {
+   "name": "23. Krakowski Półmaraton Marzanny",
+   "start_date": "2027-03-21",
+   "source": "intervals",
+   "source_id": "15678",
+   "source_url": "https://www.intervals.icu/events/15678/",
+   "end_date": "2027-03-21",
+   "country": "PL",
+   "city": "Kraków",
+   "lat": 50.06143,
+   "lon": 19.93658,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15678",
+     "source_url": "https://www.intervals.icu/events/15678/",
+     "id": "f1c8fd6e7a85"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "f1c8fd6e7a85"
+  },
+  {
    "name": "2nd Himalayan Harmony",
    "start_date": "2027-03-21",
    "source": "duv",
@@ -43988,6 +44158,39 @@
    ],
    "fetched_at": "2026-11-11T11:02:01+00:00",
    "id": "ccf096e1088d"
+  },
+  {
+   "name": "Best Day Ever Ultra",
+   "start_date": "2027-03-27",
+   "source": "intervals",
+   "source_id": "15682",
+   "source_url": "https://www.intervals.icu/events/15682/",
+   "end_date": "2027-03-27",
+   "country": "US",
+   "city": null,
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15682",
+     "source_url": "https://www.intervals.icu/events/15682/",
+     "id": "6271ea6651e4"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "6271ea6651e4"
   },
   {
    "name": "Buffalo Stampede",
@@ -51191,39 +51394,6 @@
    "name": "Trail della Riva",
    "start_date": "2027-04-10",
    "source": "intervals",
-   "source_id": "15533",
-   "source_url": "https://www.intervals.icu/events/15533/",
-   "end_date": "2027-04-10",
-   "country": "IT",
-   "city": "Guiglia",
-   "lat": 44.42432,
-   "lon": 10.96125,
-   "discipline": "trail",
-   "distances": [],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "europe"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "15533",
-     "source_url": "https://www.intervals.icu/events/15533/",
-     "id": "839df3be917a"
-    }
-   ],
-   "fetched_at": "2026-12-11T19:40:28+00:00",
-   "id": "839df3be917a"
-  },
-  {
-   "name": "Trail della Riva",
-   "start_date": "2027-04-10",
-   "source": "intervals",
    "source_id": "15619",
    "source_url": "https://www.intervals.icu/events/15619/",
    "end_date": "2027-04-10",
@@ -51252,6 +51422,39 @@
    ],
    "fetched_at": "2026-12-15T23:13:07+00:00",
    "id": "5b9476fd55df"
+  },
+  {
+   "name": "Trail della Riva",
+   "start_date": "2027-04-10",
+   "source": "intervals",
+   "source_id": "15533",
+   "source_url": "https://www.intervals.icu/events/15533/",
+   "end_date": "2027-04-10",
+   "country": "IT",
+   "city": "Guiglia",
+   "lat": 44.42432,
+   "lon": 10.96125,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15533",
+     "source_url": "https://www.intervals.icu/events/15533/",
+     "id": "839df3be917a"
+    }
+   ],
+   "fetched_at": "2026-12-11T19:40:28+00:00",
+   "id": "839df3be917a"
   },
   {
    "name": "Ultra Montseny",
@@ -66308,6 +66511,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "8eda8120e18a"
+  },
+  {
+   "name": "Skyrace des Matheysins",
+   "start_date": "2027-05-02",
+   "source": "intervals",
+   "source_id": "15679",
+   "source_url": "https://www.intervals.icu/events/15679/",
+   "end_date": "2027-05-02",
+   "country": "FR",
+   "city": "Saint-Honoré",
+   "lat": null,
+   "lon": null,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15679",
+     "source_url": "https://www.intervals.icu/events/15679/",
+     "id": "d08c0935f725"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "d08c0935f725"
   },
   {
    "name": "Toronto Marathon (HM)",
@@ -101456,6 +101692,39 @@
    "id": "4c6bcd5ed0d8"
   },
   {
+   "name": "Airdrie Backyard Ultra",
+   "start_date": "2027-07-23",
+   "source": "duv",
+   "source_id": "139621",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139621",
+   "end_date": "2027-07-24",
+   "country": "CA",
+   "city": "Airdrie",
+   "lat": 51.30011,
+   "lon": -114.03528,
+   "discipline": "ultra",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "139621",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=139621",
+     "id": "4ab8e84b7d2c"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "4ab8e84b7d2c"
+  },
+  {
    "name": "Bucovina Ultra Rocks by UTMB",
    "start_date": "2027-07-23",
    "source": "utmb",
@@ -134559,6 +134828,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "6bc6ec9889f2"
+  },
+  {
+   "name": "JAL Honolulu Marathon",
+   "start_date": "2027-12-12",
+   "source": "intervals",
+   "source_id": "15688",
+   "source_url": "https://www.intervals.icu/events/15688/",
+   "end_date": "2027-12-12",
+   "country": "US",
+   "city": "Honolulu",
+   "lat": 21.30694,
+   "lon": -157.85833,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 42.195,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15688",
+     "source_url": "https://www.intervals.icu/events/15688/",
+     "id": "c345f2a13cd6"
+    }
+   ],
+   "fetched_at": "2026-12-18T09:40:24+00:00",
+   "id": "c345f2a13cd6"
   },
   {
    "name": "Run for Breast Cancer 5K",
