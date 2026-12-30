@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-29T11:08:47+00:00",
+ "generated_at": "2026-12-30T10:53:54+00:00",
  "sources": {
   "traillab": {
    "status": "ok",
    "count": 3,
-   "fetched_at": "2026-12-29T11:04:09+00:00"
+   "fetched_at": "2026-12-30T10:49:15+00:00"
   },
   "utmb": {
    "status": "ok",
    "count": 61,
-   "fetched_at": "2026-12-29T11:04:09+00:00"
+   "fetched_at": "2026-12-30T10:49:15+00:00"
   },
   "intervals": {
    "status": "ok",
-   "count": 1128,
-   "fetched_at": "2026-12-29T11:04:09+00:00"
+   "count": 1138,
+   "fetched_at": "2026-12-30T10:49:15+00:00"
   },
   "duv": {
    "status": "ok",
-   "count": 2622,
-   "fetched_at": "2026-12-29T11:04:09+00:00"
+   "count": 2621,
+   "fetched_at": "2026-12-30T10:49:15+00:00"
   }
  },
  "events": [
@@ -114,82 +114,6 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "b56db3d5e767"
-  },
-  {
-   "name": "2nd Holiday Five Day",
-   "start_date": "2026-12-29",
-   "source": "duv",
-   "source_id": "128357",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128357",
-   "end_date": "2026-12-31",
-   "country": "US",
-   "city": "Winter Park",
-   "lat": 28.6,
-   "lon": -81.33924,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 50.0,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "americas"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "128357",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128357",
-     "id": "815847dafbf8"
-    }
-   ],
-   "fetched_at": "2026-12-29T11:04:09+00:00",
-   "id": "815847dafbf8"
-  },
-  {
-   "name": "7. Schloss Tatenhausen Ultramarathon",
-   "start_date": "2026-12-29",
-   "source": "duv",
-   "source_id": "134349",
-   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=134349",
-   "end_date": "2026-12-29",
-   "country": "DE",
-   "city": "Halle/Westfalen",
-   "lat": 52.06007,
-   "lon": 8.36083,
-   "discipline": "ultra",
-   "distances": [
-    {
-     "km": 45.6,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "europe"
-   ],
-   "sources": [
-    {
-     "source": "duv",
-     "source_id": "134349",
-     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=134349",
-     "id": "cabeb1d81c73"
-    }
-   ],
-   "fetched_at": "2026-10-18T13:41:31+00:00",
-   "id": "cabeb1d81c73"
   },
   {
    "name": "14th Snowdrop Ultra 55 Hour Race",
@@ -349,6 +273,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "cb5ccdf3e2b3"
+  },
+  {
+   "name": "2nd Holiday Five Day",
+   "start_date": "2026-12-30",
+   "source": "duv",
+   "source_id": "128358",
+   "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128358",
+   "end_date": "2026-12-31",
+   "country": "US",
+   "city": "Winter Park",
+   "lat": 28.6,
+   "lon": -81.33924,
+   "discipline": "ultra",
+   "distances": [
+    {
+     "km": 50.0,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "duv",
+     "source_id": "128358",
+     "source_url": "https://statistik.d-u-v.org/eventdetail.php?event=128358",
+     "id": "49178988578a"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "49178988578a"
   },
   {
    "name": "3rd Moccasin 24",
@@ -1364,6 +1326,39 @@
    "name": "Oliebollenloop",
    "start_date": "2026-12-31",
    "source": "intervals",
+   "source_id": "15910",
+   "source_url": "https://www.intervals.icu/events/15910/",
+   "end_date": "2026-12-31",
+   "country": "NL",
+   "city": "Burgum",
+   "lat": 53.19243,
+   "lon": 5.99009,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15910",
+     "source_url": "https://www.intervals.icu/events/15910/",
+     "id": "4b45bc0e42b8"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "4b45bc0e42b8"
+  },
+  {
+   "name": "Oliebollenloop",
+   "start_date": "2026-12-31",
+   "source": "intervals",
    "source_id": "13725",
    "source_url": "https://www.intervals.icu/events/13725/",
    "end_date": "2026-12-31",
@@ -1496,6 +1491,39 @@
    ],
    "fetched_at": "2026-12-29T11:04:09+00:00",
    "id": "9f11a24b4d3d"
+  },
+  {
+   "name": "San Silvestre Complutense",
+   "start_date": "2026-12-31",
+   "source": "intervals",
+   "source_id": "15916",
+   "source_url": "https://www.intervals.icu/events/15916/",
+   "end_date": "2026-12-31",
+   "country": "ES",
+   "city": "Madrid",
+   "lat": 40.4165,
+   "lon": -3.70256,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15916",
+     "source_url": "https://www.intervals.icu/events/15916/",
+     "id": "c2c70aef0869"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "c2c70aef0869"
   },
   {
    "name": "San Silvestre Llanes",
@@ -3739,39 +3767,6 @@
    "name": "Chocolate Run",
    "start_date": "2027-01-06",
    "source": "intervals",
-   "source_id": "15520",
-   "source_url": "https://www.intervals.icu/events/15520/",
-   "end_date": "2027-01-06",
-   "country": "IT",
-   "city": "Casalgrande",
-   "lat": 44.58466,
-   "lon": 10.7355,
-   "discipline": "road",
-   "distances": [],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "europe"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "15520",
-     "source_url": "https://www.intervals.icu/events/15520/",
-     "id": "c8f8f4483131"
-    }
-   ],
-   "fetched_at": "2026-12-10T18:19:03+00:00",
-   "id": "c8f8f4483131"
-  },
-  {
-   "name": "Chocolate Run",
-   "start_date": "2027-01-06",
-   "source": "intervals",
    "source_id": "15618",
    "source_url": "https://www.intervals.icu/events/15618/",
    "end_date": "2027-01-06",
@@ -3800,6 +3795,39 @@
    ],
    "fetched_at": "2026-12-15T23:13:07+00:00",
    "id": "5269aa05223a"
+  },
+  {
+   "name": "Chocolate Run",
+   "start_date": "2027-01-06",
+   "source": "intervals",
+   "source_id": "15520",
+   "source_url": "https://www.intervals.icu/events/15520/",
+   "end_date": "2027-01-06",
+   "country": "IT",
+   "city": "Casalgrande",
+   "lat": 44.58466,
+   "lon": 10.7355,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15520",
+     "source_url": "https://www.intervals.icu/events/15520/",
+     "id": "c8f8f4483131"
+    }
+   ],
+   "fetched_at": "2026-12-10T18:19:03+00:00",
+   "id": "c8f8f4483131"
   },
   {
    "name": "Chocolate Run",
@@ -13946,6 +13974,39 @@
    "id": "07d5faaf690e"
   },
   {
+   "name": "La Joya Requena",
+   "start_date": "2027-01-30",
+   "source": "intervals",
+   "source_id": "15905",
+   "source_url": "https://www.intervals.icu/events/15905/",
+   "end_date": "2027-01-30",
+   "country": "ES",
+   "city": "Valencia",
+   "lat": 39.47391,
+   "lon": -0.37966,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15905",
+     "source_url": "https://www.intervals.icu/events/15905/",
+     "id": "218b7f660d40"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "218b7f660d40"
+  },
+  {
    "name": "Leersumse Veld Ultra",
    "start_date": "2027-01-30",
    "source": "duv",
@@ -17376,6 +17437,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "b15dc8c9ec6d"
+  },
+  {
+   "name": "Grid Iron 4 Miler",
+   "start_date": "2027-02-07",
+   "source": "intervals",
+   "source_id": "15913",
+   "source_url": "https://www.intervals.icu/events/15913/",
+   "end_date": "2027-02-07",
+   "country": "US",
+   "city": "New York",
+   "lat": 40.71427,
+   "lon": -74.00597,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "americas"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15913",
+     "source_url": "https://www.intervals.icu/events/15913/",
+     "id": "49a43b75762f"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "49a43b75762f"
   },
   {
    "name": "Media maratón Murcia",
@@ -23323,44 +23417,6 @@
    "name": "Saint Valentine Marathon",
    "start_date": "2027-02-21",
    "source": "intervals",
-   "source_id": "14510",
-   "source_url": "https://www.intervals.icu/events/14510/",
-   "end_date": "2027-02-21",
-   "country": "IT",
-   "city": "San Valentino Torio",
-   "lat": 40.79109,
-   "lon": 14.60333,
-   "discipline": "road",
-   "distances": [
-    {
-     "km": 42.195,
-     "elevation_gain_m": null
-    }
-   ],
-   "registration": {
-    "status": "unknown",
-    "opens": null,
-    "closes": null,
-    "url": null
-   },
-   "region_tags": [
-    "europe"
-   ],
-   "sources": [
-    {
-     "source": "intervals",
-     "source_id": "14510",
-     "source_url": "https://www.intervals.icu/events/14510/",
-     "id": "101bac34e32b"
-    }
-   ],
-   "fetched_at": "2026-10-29T10:01:32+00:00",
-   "id": "101bac34e32b"
-  },
-  {
-   "name": "Saint Valentine Marathon",
-   "start_date": "2027-02-21",
-   "source": "intervals",
    "source_id": "14462",
    "source_url": "https://www.intervals.icu/events/14462/",
    "end_date": "2027-02-21",
@@ -23432,6 +23488,44 @@
    ],
    "fetched_at": "2026-10-28T09:42:50+00:00",
    "id": "2164956d760c"
+  },
+  {
+   "name": "Saint Valentine Marathon",
+   "start_date": "2027-02-21",
+   "source": "intervals",
+   "source_id": "14510",
+   "source_url": "https://www.intervals.icu/events/14510/",
+   "end_date": "2027-02-21",
+   "country": "IT",
+   "city": "San Valentino Torio",
+   "lat": 40.79109,
+   "lon": 14.60333,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 42.195,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "14510",
+     "source_url": "https://www.intervals.icu/events/14510/",
+     "id": "101bac34e32b"
+    }
+   ],
+   "fetched_at": "2026-10-29T10:01:32+00:00",
+   "id": "101bac34e32b"
   },
   {
    "name": "Trail Sísmica Race",
@@ -25317,6 +25411,39 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "be52fe771743"
+  },
+  {
+   "name": "Acht van Langezwaag",
+   "start_date": "2027-02-27",
+   "source": "intervals",
+   "source_id": "15911",
+   "source_url": "https://www.intervals.icu/events/15911/",
+   "end_date": "2027-02-27",
+   "country": "NL",
+   "city": "Langezwaag",
+   "lat": 52.98257,
+   "lon": 6.0024,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15911",
+     "source_url": "https://www.intervals.icu/events/15911/",
+     "id": "f74bd3be9970"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "f74bd3be9970"
   },
   {
    "name": "Bom Bom Trail Festival 50 km Ultra",
@@ -50893,6 +51020,44 @@
    "id": "0cc168d93c94"
   },
   {
+   "name": "Deutsche Post Halbmarathon",
+   "start_date": "2027-04-11",
+   "source": "intervals",
+   "source_id": "15907",
+   "source_url": "https://www.intervals.icu/events/15907/",
+   "end_date": "2027-04-11",
+   "country": "DE",
+   "city": "Bonn",
+   "lat": 50.73438,
+   "lon": 7.09549,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 42.195,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15907",
+     "source_url": "https://www.intervals.icu/events/15907/",
+     "id": "36f5833f8b59"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "36f5833f8b59"
+  },
+  {
    "name": "Deutsche Post Marathon Bonn",
    "start_date": "2027-04-11",
    "source": "intervals",
@@ -54589,6 +54754,39 @@
    ],
    "fetched_at": "2026-12-03T02:24:40+00:00",
    "id": "0c62276fc293"
+  },
+  {
+   "name": "BYU Lūša pēdās 2027",
+   "start_date": "2027-04-17",
+   "source": "intervals",
+   "source_id": "15906",
+   "source_url": "https://www.intervals.icu/events/15906/",
+   "end_date": "2027-04-17",
+   "country": "LV",
+   "city": "Jēkabpils",
+   "lat": 56.49903,
+   "lon": 25.85735,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15906",
+     "source_url": "https://www.intervals.icu/events/15906/",
+     "id": "4219d7db053e"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "4219d7db053e"
   },
   {
    "name": "Boston 5K",
@@ -59408,6 +59606,44 @@
    ],
    "fetched_at": "2026-10-18T13:41:31+00:00",
    "id": "3a07fcdcdabc"
+  },
+  {
+   "name": "Bergen City Marathon",
+   "start_date": "2027-04-24",
+   "source": "intervals",
+   "source_id": "15914",
+   "source_url": "https://www.intervals.icu/events/15914/",
+   "end_date": "2027-04-24",
+   "country": "NO",
+   "city": "Bergen",
+   "lat": 60.39299,
+   "lon": 5.32415,
+   "discipline": "road",
+   "distances": [
+    {
+     "km": 42.195,
+     "elevation_gain_m": null
+    }
+   ],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15914",
+     "source_url": "https://www.intervals.icu/events/15914/",
+     "id": "8d7f42774340"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "8d7f42774340"
   },
   {
    "name": "Botamarges",
@@ -84719,6 +84955,39 @@
    ],
    "fetched_at": "2026-12-26T10:05:43+00:00",
    "id": "8c6c234f2e44"
+  },
+  {
+   "name": "Vilkaču maratons 2027",
+   "start_date": "2027-06-05",
+   "source": "intervals",
+   "source_id": "15912",
+   "source_url": "https://www.intervals.icu/events/15912/",
+   "end_date": "2027-06-05",
+   "country": "LV",
+   "city": "Tukums Municipality",
+   "lat": 56.96764,
+   "lon": 23.15554,
+   "discipline": "trail",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15912",
+     "source_url": "https://www.intervals.icu/events/15912/",
+     "id": "69a285c802af"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "69a285c802af"
   },
   {
    "name": "Wilhelmsfelder Kerwelauf",
@@ -113978,6 +114247,39 @@
    ],
    "fetched_at": "2026-11-30T13:46:35+00:00",
    "id": "3d4bc445f5cf"
+  },
+  {
+   "name": "Mitteldistanz Triathlon",
+   "start_date": "2027-08-22",
+   "source": "intervals",
+   "source_id": "15908",
+   "source_url": "https://www.intervals.icu/events/15908/",
+   "end_date": "2027-08-22",
+   "country": "DE",
+   "city": "Malterdingen",
+   "lat": 48.15719,
+   "lon": 7.78608,
+   "discipline": "road",
+   "distances": [],
+   "registration": {
+    "status": "unknown",
+    "opens": null,
+    "closes": null,
+    "url": null
+   },
+   "region_tags": [
+    "europe"
+   ],
+   "sources": [
+    {
+     "source": "intervals",
+     "source_id": "15908",
+     "source_url": "https://www.intervals.icu/events/15908/",
+     "id": "d28effe030a4"
+    }
+   ],
+   "fetched_at": "2026-12-30T10:49:15+00:00",
+   "id": "d28effe030a4"
   },
   {
    "name": "Medio maratón de Buenos Aires",
